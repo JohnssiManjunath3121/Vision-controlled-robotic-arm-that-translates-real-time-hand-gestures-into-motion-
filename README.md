@@ -1,0 +1,2 @@
+# Vision-controlled-robotic-arm-that-translates-real-time-hand-gestures-into-motion-
+The primary goal is to create a  non-contact human-robot interface that leverages modern computer vision technology. The application captures a video stream from a standard webcam, uses the MediaPipe library to detect and track the user's hand, and translates specific finger movements into precise commands for the robotic arm
